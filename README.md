@@ -1,6 +1,8 @@
 # workout2
 
 A new Flutter project.
+Ich versuche auf youtoube mith koko workout app nachzusprogrammieren.
+
 
 ## Getting Started
 
